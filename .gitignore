@@ -1,0 +1,32 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# secrets
+.env
+backend/.env
+
+# databases
+*.db
+*.db-wal
+*.db-shm
+*.bak
+*.bak-*
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# node / react
+node_modules/
+frontend/build/
+build/
+
+# runtime uploads
+uploads/
+backend/uploads/
+
+# windows shortcuts
+*.lnk
+
+# once-a-day release check cache
+backend/update_check.json
